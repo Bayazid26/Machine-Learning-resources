@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Learn machine learning by building all the fundamentals from scratch - with Python
 
 <img align="right" src="https://github.com/neonwatty/machine-learning-refined-readme-gifs/raw/main/images/cover_2nd.png" height="420">
@@ -472,3 +473,6 @@ You'll find a large number of [intuitive animations](#our-pedagogy) in the [note
 - From [Amazon](https://www.amazon.com/Machine-Learning-Refined-Foundations-Applications/dp/1108480721)
 - From [Barnes & Noble](https://www.barnesandnoble.com/w/machine-learning-refined-jeremy-watt/1136155294?ean=9781108480727)
   <br><br>
+=======
+# Machine-Learning-resources
+>>>>>>> ed88cc2cf6938029d668bb978a0457883afd2b02
